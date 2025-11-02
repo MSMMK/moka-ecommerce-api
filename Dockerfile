@@ -2,7 +2,7 @@ FROM openjdk:21-jdk-slim
 
 WORKDIR /app
 
-RUN
+# RUN
 
 RUN mvn clean install
 
